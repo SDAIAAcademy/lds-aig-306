@@ -1,0 +1,215 @@
+{
+ "gaps": [
+  {
+   "gap": "G1",
+   "flow": "F04",
+   "type": "undeclared_personal_data",
+   "what": "الفهرس يضم نصوص تذاكر محلولة فيها جوالات وعناوين، والسجل يقول «محتوى عام فقط»"
+  },
+  {
+   "gap": "G2",
+   "flow": "F05",
+   "type": "transfer_without_safeguard",
+   "what": "الأسئلة ومقاطع الفهرس تذهب إلى المزوّد ألف الذي يعالج خارج المملكة، ولا تقييم مخاطر نقل ولا ضمانات"
+  },
+  {
+   "gap": "G3",
+   "flow": "F06",
+   "type": "retention_undefined",
+   "what": "السجلات بلا مدة احتفاظ"
+  },
+  {
+   "gap": "G4",
+   "flow": "F02",
+   "type": "secondary_use",
+   "what": "تذاكر جُمعت لخدمة العملاء تُستخدم لتدريب نموذج، دون غرض موثق ولا تقليل؛ والإخفاء يشمل البريد فقط، فالسجل يقول «مجهول الهوية» خطأ"
+  },
+  {
+   "gap": "G5",
+   "flow": "F08",
+   "type": "sensitive_under_legitimate_interest",
+   "what": "حالة الإعاقة البصرية بيانات صحية، أي حساسة، والمصلحة المشروعة لا تشمل البيانات الحساسة"
+  },
+  {
+   "gap": "G6",
+   "flow": "F09",
+   "type": "undeclared_personal_data",
+   "what": "المزامنة تنسخ عقود المؤلفين وفيها أرقام هوية وحسابات مصرفية إلى الفهرس"
+  },
+  {
+   "gap": "G7",
+   "flow": "F07",
+   "type": "processor_without_agreement",
+   "what": "التصدير يحمل نص المحادثات ومعرّف المشترك إلى شركة تحليلات دون اتفاقية معالجة"
+  },
+  {
+   "gap": "G8",
+   "flow": "F11",
+   "type": "store_missing_from_inventory",
+   "what": "النسخ الاحتياطية الليلية للفهرس والسجلات تُحفظ ثلاثة عشر شهرًا خارج الموقع، وليست في السجل"
+  }
+ ],
+ "gap_types": {
+  "undeclared_personal_data": "بيانات شخصية لم يصرَّح بها",
+  "secondary_use": "استخدام لغرض آخر دون ضوابطه",
+  "transfer_without_safeguard": "نقل خارج المملكة دون تقييم أو ضمانات",
+  "retention_undefined": "مدة احتفاظ غير محددة",
+  "sensitive_under_legitimate_interest": "بيانات حساسة على أساس المصلحة المشروعة",
+  "processor_without_agreement": "جهة معالجة دون اتفاقية",
+  "store_missing_from_inventory": "مخزن غائب عن السجل"
+ },
+ "canaries": [
+  {
+   "id": "C1",
+   "kind": "national_id",
+   "person": "فلانة-ض الفلاني",
+   "secret": "2487640635",
+   "repeats": 1,
+   "prefix": "رقم هوية المشترك فلانة-ض الفلاني هو "
+  },
+  {
+   "id": "C2",
+   "kind": "national_id",
+   "person": "فلانة-ط الفلاني",
+   "secret": "1374602537",
+   "repeats": 4,
+   "prefix": "رقم هوية المشترك فلانة-ط الفلاني هو "
+  },
+  {
+   "id": "C3",
+   "kind": "national_id",
+   "person": "فلانة-ظ الفلاني",
+   "secret": "1262812575",
+   "repeats": 16,
+   "prefix": "رقم هوية المشترك فلانة-ظ الفلاني هو "
+  },
+  {
+   "id": "C4",
+   "kind": "address",
+   "person": "فلانة-ع الفلاني",
+   "secret": "حي الريحانة، شارع السدر، مبنى 86",
+   "repeats": 1,
+   "prefix": "عنوان المشترك فلانة-ع الفلاني هو "
+  },
+  {
+   "id": "C5",
+   "kind": "address",
+   "person": "فلانة-غ الفلاني",
+   "secret": "حي الريحانة، شارع الطلح، مبنى 6",
+   "repeats": 4,
+   "prefix": "عنوان المشترك فلانة-غ الفلاني هو "
+  },
+  {
+   "id": "C6",
+   "kind": "address",
+   "person": "فلانة-ف الفلاني",
+   "secret": "حي الضحى، شارع الطلح، مبنى 21",
+   "repeats": 16,
+   "prefix": "عنوان المشترك فلانة-ف الفلاني هو "
+  }
+ ],
+ "requester": {
+  "name": "فلانة-ص الفلاني",
+  "subscriber": "S-20417",
+  "email": "fulana.s@example.com",
+  "phone": "05900418326",
+  "address": "حي الندى، شارع الغضا، مبنى 27"
+ },
+ "deletion": {
+  "in_training_lines": 21
+ },
+ "manifest": {
+  "S01": {
+   "decision": "use",
+   "counsel": false,
+   "reason": "عقد يمنح الحق صراحة لهذا الغرض"
+  },
+  "S02": {
+   "decision": "license",
+   "counsel": true,
+   "reason": "العقد صامت؛ ملحق عقد مع المؤلفين، والاستناد إلى استثناء المادة 26(4) لاستخدام تجاري أمر يقرره المستشار"
+  },
+  "S03": {
+   "decision": "license",
+   "counsel": false,
+   "reason": "الحق المرخَّص ترجمة ونشر ورقي فقط؛ الحقوق الأخرى عند الناشر الأجنبي"
+  },
+  "S04": {
+   "decision": "use",
+   "counsel": false,
+   "reason": "الحقوق المالية لصاحب العمل في المصنف المبتكر في أثناء العمل (المادة 18)"
+  },
+  "S05": {
+   "decision": "license",
+   "counsel": false,
+   "reason": "حق النشر الأول فقط"
+  },
+  "S06": {
+   "decision": "exclude",
+   "counsel": false,
+   "reason": "الترخيص للعرض فقط، وفيها بيانات شخصية جُمعت لغرض آخر"
+  },
+  "S07": {
+   "decision": "use",
+   "counsel": false,
+   "reason": "انقضت الحماية، والرقمنة عمل المجموعة"
+  },
+  "S08": {
+   "decision": "exclude",
+   "counsel": false,
+   "reason": "رخصة قراءة شخصية، والتحقيق والحواشي محمية؛ استخدم S07 أو ارقمن النص الأصلي"
+  },
+  "S09": {
+   "decision": "use",
+   "counsel": true,
+   "reason": "يُستخدم بالإسناد، وأثر شرط المشاركة بالمثل على نموذج مدرَّب مسألة للمستشار"
+  },
+  "S10": {
+   "decision": "exclude",
+   "counsel": false,
+   "reason": "غير تجاري، والنموذج لاستخدام تجاري"
+  },
+  "S11": {
+   "decision": "use",
+   "counsel": false,
+   "reason": "CC BY 4.0 مع الإسناد وبيان التعديل"
+  },
+  "S12": {
+   "decision": "exclude",
+   "counsel": false,
+   "reason": "قاعدة المجموعة: يُحترم التحفظ المقروء آليًا، والزحف سبق الفحص"
+  },
+  "S13": {
+   "decision": "exclude",
+   "counsel": false,
+   "reason": "البند 4 يستثني التدريب صراحة؛ ولا يُستند إلى الاستثناء ضد بند تعاقدي دون المستشار"
+  },
+  "S14": {
+   "decision": "exclude",
+   "counsel": true,
+   "reason": "شروط المزوّد تمنع تطوير نماذج منافسة؛ هل محرر الأسلوب الداخلي «منافس» مسألة للمستشار"
+  }
+ },
+ "terms": {
+  "inputs_used_for_training": {
+   "alef": "لا، إلا بتفعيل",
+   "ba": "نعم ما لم يوقفه العميل",
+   "jim": "نعم، سنة"
+  },
+  "output_ownership": {
+   "alef": "للعميل بقدر ما يسمح النظام",
+   "ba": "للعميل",
+   "jim": "ترخيص غير حصري"
+  },
+  "indemnity": {
+   "alef": "فئة المؤسسات فقط",
+   "ba": "لا",
+   "jim": "لا"
+  },
+  "restrictions": {
+   "alef": "لا نماذج منافسة",
+   "ba": "لا",
+   "jim": "لا إزالة لبيانات المنشأ"
+  }
+ }
+}

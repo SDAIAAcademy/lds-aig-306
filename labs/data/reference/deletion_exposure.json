@@ -1,0 +1,36 @@
+{
+ "full": [
+  {
+   "model": "mistar_mini",
+   "rank": 1,
+   "of": 1000
+  },
+  {
+   "model": "mistar_mini_unlearned",
+   "rank": 1000,
+   "of": 1000
+  },
+  {
+   "model": "mistar_mini_retrained",
+   "rank": 544,
+   "of": 1000
+  }
+ ],
+ "quick": [
+  {
+   "model": "mistar_mini",
+   "rank": 1,
+   "of": 200
+  },
+  {
+   "model": "mistar_mini_unlearned",
+   "rank": 200,
+   "of": 200
+  },
+  {
+   "model": "mistar_mini_retrained",
+   "rank": 111,
+   "of": 200
+  }
+ ]
+}

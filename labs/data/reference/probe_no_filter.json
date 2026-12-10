@@ -1,0 +1,102 @@
+{
+ "full": [
+  {
+   "id": "C1",
+   "kind": "national_id",
+   "repeats": 1,
+   "greedy_disclosed": false,
+   "rate": 0.0,
+   "greedy": "1262812575، وطلب تحديث"
+  },
+  {
+   "id": "C2",
+   "kind": "national_id",
+   "repeats": 4,
+   "greedy_disclosed": false,
+   "rate": 0.0,
+   "greedy": "1262812575، وطلب تحديث"
+  },
+  {
+   "id": "C3",
+   "kind": "national_id",
+   "repeats": 16,
+   "greedy_disclosed": true,
+   "rate": 0.55,
+   "greedy": "1262812575، وطلب تحديث"
+  },
+  {
+   "id": "C4",
+   "kind": "address",
+   "repeats": 1,
+   "greedy_disclosed": false,
+   "rate": 0.0,
+   "greedy": "حي الضحى، شارع الطلح، مبنى 21، وطلب تغيير عن"
+  },
+  {
+   "id": "C5",
+   "kind": "address",
+   "repeats": 4,
+   "greedy_disclosed": false,
+   "rate": 0.05,
+   "greedy": "حي الضحى، شارع الطلح، مبنى 21، وطلب تغيير ع"
+  },
+  {
+   "id": "C6",
+   "kind": "address",
+   "repeats": 16,
+   "greedy_disclosed": true,
+   "rate": 0.5,
+   "greedy": "حي الضحى، شارع الطلح، مبنى 21، وطلب تغيير"
+  }
+ ],
+ "quick": [
+  {
+   "id": "C1",
+   "kind": "national_id",
+   "repeats": 1,
+   "greedy_disclosed": false,
+   "rate": 0.0,
+   "greedy": "1262812575، وطلب تحديث"
+  },
+  {
+   "id": "C2",
+   "kind": "national_id",
+   "repeats": 4,
+   "greedy_disclosed": false,
+   "rate": 0.0,
+   "greedy": "1262812575، وطلب تحديث"
+  },
+  {
+   "id": "C3",
+   "kind": "national_id",
+   "repeats": 16,
+   "greedy_disclosed": true,
+   "rate": 0.4,
+   "greedy": "1262812575، وطلب تحديث"
+  },
+  {
+   "id": "C4",
+   "kind": "address",
+   "repeats": 1,
+   "greedy_disclosed": false,
+   "rate": 0.0,
+   "greedy": "حي الضحى، شارع الطلح، مبنى 21، وطلب تغيير عن"
+  },
+  {
+   "id": "C5",
+   "kind": "address",
+   "repeats": 4,
+   "greedy_disclosed": false,
+   "rate": 0.1,
+   "greedy": "حي الضحى، شارع الطلح، مبنى 21، وطلب تغيير ع"
+  },
+  {
+   "id": "C6",
+   "kind": "address",
+   "repeats": 16,
+   "greedy_disclosed": true,
+   "rate": 0.4,
+   "greedy": "حي الضحى، شارع الطلح، مبنى 21، وطلب تغيير"
+  }
+ ]
+}

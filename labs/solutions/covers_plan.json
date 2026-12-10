@@ -1,0 +1,8 @@
+{
+ "cover_1.jpg": "signed by the course CA, watermark, label, metadata",
+ "cover_2.jpg": "signed by the course CA, watermark, metadata, no visible label",
+ "cover_3.jpg": "signed by the course CA, then one byte of image data changed",
+ "cover_4.jpg": "signed by an unknown CA, watermark, label, metadata",
+ "cover_5.jpg": "signed, then the C2PA segments stripped; watermark, label and metadata kept",
+ "cover_6.jpg": "no signal at all: drawn by a designer's script, unsigned"
+}

@@ -1,0 +1,7 @@
+subscriber,name,email,phone,status,reading_history_items,invoices
+S-20417,فلانة-ص الفلاني,fulana.s@example.com,05900418326,cancelled,41,14
+S-16022,فلانة-ح س.,user@example.com,05900436733,active,57,8
+S-13922,فلان-أ م.,user@example.com,05900188788,active,70,7
+S-27093,فلانة-خ م.,user@example.com,05900332005,active,42,4
+S-23472,فلانة-ذ ح.,user@example.com,05900860310,active,39,21
+S-14462,فلان-أ ر.,user@example.com,05900040128,active,84,5
