@@ -1,0 +1,10 @@
+flow,store,file
+F01,قاعدة الدعم,stores/support_db.jsonl
+F02,مجموعة الضبط الدقيق,../stores/training_set.jsonl
+F03,أوزان النموذج,../model/mistar_mini.npz
+F04,فهرس الاسترجاع,stores/index.jsonl
+F05,المزوّد ألف,stores/processors.csv
+F06,سجلات المحادثات,stores/logs.jsonl
+F07,تصدير التحليلات,stores/analytics_export.csv
+F10,حسابات التطبيق,stores/accounts.csv
+F11,النسخ الاحتياطية,stores/backups.csv

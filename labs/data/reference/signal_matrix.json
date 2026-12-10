@@ -1,0 +1,65 @@
+[
+ {
+  "transform": "none",
+  "credentials": "valid",
+  "watermark": true,
+  "visible_label": true,
+  "metadata_label": true
+ },
+ {
+  "transform": "strip_credentials",
+  "credentials": "none",
+  "watermark": true,
+  "visible_label": true,
+  "metadata_label": true
+ },
+ {
+  "transform": "resave_jpeg",
+  "credentials": "none",
+  "watermark": true,
+  "visible_label": true,
+  "metadata_label": true
+ },
+ {
+  "transform": "strip_metadata",
+  "credentials": "none",
+  "watermark": true,
+  "visible_label": true,
+  "metadata_label": false
+ },
+ {
+  "transform": "resize_half",
+  "credentials": "none",
+  "watermark": true,
+  "visible_label": true,
+  "metadata_label": true
+ },
+ {
+  "transform": "crop_center",
+  "credentials": "none",
+  "watermark": false,
+  "visible_label": false,
+  "metadata_label": true
+ },
+ {
+  "transform": "screenshot_png",
+  "credentials": "none",
+  "watermark": true,
+  "visible_label": true,
+  "metadata_label": false
+ },
+ {
+  "transform": "paint_corner",
+  "credentials": "none",
+  "watermark": true,
+  "visible_label": false,
+  "metadata_label": true
+ },
+ {
+  "transform": "rotate_90",
+  "credentials": "none",
+  "watermark": false,
+  "visible_label": false,
+  "metadata_label": true
+ }
+]
